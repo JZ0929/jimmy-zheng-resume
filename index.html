@@ -26,8 +26,10 @@
       <nav class="main-nav" id="main-nav" aria-label="主要導覽">
         <ul class="nav-list">
           <li><a href="#about" class="nav-link" data-zh="關於我" data-en="About">關於我</a></li>
+          <li><a href="#highlights" class="nav-link" data-zh="專業亮點" data-en="Highlights">專業亮點</a></li>
           <li><a href="#experience" class="nav-link" data-zh="工作經歷" data-en="Experience">工作經歷</a></li>
           <li><a href="#skills" class="nav-link" data-zh="核心能力" data-en="Skills">核心能力</a></li>
+          <li><a href="#portfolio" class="nav-link" data-zh="成果案例" data-en="Selected Work">成果案例</a></li>
           <li><a href="#education" class="nav-link" data-zh="學歷與期望" data-en="Education">學歷與期望</a></li>
           <li><a href="#contact" class="nav-link" data-zh="聯絡方式" data-en="Contact">聯絡方式</a></li>
         </ul>
@@ -54,13 +56,19 @@
     <section id="hero" class="hero-section">
       <div class="container hero-grid">
         <div class="hero-content">
-          <p class="hero-eyebrow" data-zh="個人履歷・台北市北投區" data-en="Resume · Beitou District, Taipei">個人履歷・台北市北投區</p>
+          <p class="hero-eyebrow" data-zh="👋 嗨，我是 Jimmy・台北市北投區" data-en="👋 Hi, I’m Jimmy · Beitou, Taipei">👋 嗨，我是 Jimmy・台北市北投區</p>
           <h1 class="hero-title">
             <span class="hero-name-zh">鄭宇君</span>
             <span class="hero-name-en">Jimmy Zheng</span>
           </h1>
           <p class="hero-roles" data-zh="行銷主管・國外業務・專案經理・品牌經理" data-en="Marketing Manager · International Sales · Project Manager · Brand Manager">行銷主管・國外業務・專案經理・品牌經理</p>
           <p class="hero-tagline" data-zh="具跨產業行銷、品牌經營、國際業務與營運管理經驗" data-en="Cross-industry experience in marketing, brand management, international sales, and operations management.">具跨產業行銷、品牌經營、國際業務與營運管理經驗</p>
+
+          <div class="hero-tags" aria-label="專業定位">
+            <span data-zh="策略 × 執行" data-en="Strategy × Execution">策略 × 執行</span>
+            <span data-zh="品牌 × 成長" data-en="Brand × Growth">品牌 × 成長</span>
+            <span data-zh="台灣 × 東南亞" data-en="Taiwan × Southeast Asia">台灣 × 東南亞</span>
+          </div>
 
           <div class="hero-cta">
             <a href="#contact" class="btn-primary" data-zh="立即聯絡" data-en="Contact Me">立即聯絡</a>
@@ -71,17 +79,8 @@
 
         <div class="hero-visual">
           <div class="avatar-card">
-            <svg class="hero-avatar" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="鄭宇君 Jimmy Zheng JZ 個人識別標誌">
-              <defs>
-                <linearGradient id="jz-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#1E40AF" />
-                  <stop offset="100%" stop-color="#0D9488" />
-                </linearGradient>
-              </defs>
-              <rect x="6" y="6" width="148" height="148" rx="32" fill="url(#jz-gradient)" />
-              <rect x="14" y="14" width="132" height="132" rx="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="1.5" />
-              <text x="80" y="96" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Noto Sans TC, sans-serif" font-size="56" font-weight="700" letter-spacing="2">JZ</text>
-            </svg>
+            <span class="avatar-kicker" data-zh="大頭公仔名片" data-en="Big-head character card">大頭公仔名片</span>
+            <img class="hero-avatar" src="./assets/jimmy-zheng-big-head.png" width="360" height="360" alt="鄭宇君 Jimmy Zheng 大頭公仔頭像">
             <div class="avatar-meta">
               <span class="status-dot" aria-hidden="true"></span>
               <span data-zh="錄取後一個月可上班" data-en="Available 1 month after offer">錄取後一個月可上班</span>
@@ -138,6 +137,47 @@
             </p>
             <footer class="philosophy-footer">— 鄭宇君 Jimmy Zheng</footer>
           </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Highlights Section -->
+    <section id="highlights" class="section highlights-section reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-zh="我能帶來什麼" data-en="What I Bring">我能帶來什麼</p>
+          <h2 class="section-title" data-zh="把市場洞察變成可執行的成長方案" data-en="Turning market insight into executable growth">把市場洞察變成可執行的成長方案</h2>
+          <p class="section-subtitle" data-zh="從研究、定位、溝通到落地，讓策略不只停留在簡報裡。" data-en="From research and positioning to alignment and execution, I help ideas move beyond the slide deck.">從研究、定位、溝通到落地，讓策略不只停留在簡報裡。</p>
+        </div>
+
+        <div class="highlight-grid">
+          <article class="card highlight-card">
+            <span class="highlight-icon" aria-hidden="true">01</span>
+            <h3 class="card-title" data-zh="市場洞察 → 商業策略" data-en="Insight → Business Strategy">市場洞察 → 商業策略</h3>
+            <p data-zh="用市場調研、競品分析與客戶需求，拆解產品機會，建立清楚的品牌與上市路徑。" data-en="Use research, competitor analysis, and customer needs to identify product opportunities and build a clear brand and go-to-market path.">用市場調研、競品分析與客戶需求，拆解產品機會，建立清楚的品牌與上市路徑。</p>
+            <div class="highlight-tags"><span>Research</span><span>Positioning</span><span>Go-to-market</span></div>
+          </article>
+
+          <article class="card highlight-card">
+            <span class="highlight-icon" aria-hidden="true">02</span>
+            <h3 class="card-title" data-zh="跨部門推進 → 把計畫落地" data-en="Alignment → Delivery">跨部門推進 → 把計畫落地</h3>
+            <p data-zh="串連原廠、經銷商、技術團隊與內部夥伴，將複雜專案拆成可追蹤、可交付的行動。" data-en="Align OEMs, distributors, technical teams, and internal partners to turn complex projects into trackable, deliverable actions.">串連原廠、經銷商、技術團隊與內部夥伴，將複雜專案拆成可追蹤、可交付的行動。</p>
+            <div class="highlight-tags"><span>Operations</span><span>Partnerships</span><span>Execution</span></div>
+          </article>
+
+          <article class="card highlight-card">
+            <span class="highlight-icon" aria-hidden="true">03</span>
+            <h3 class="card-title" data-zh="台灣 → 東南亞市場連結" data-en="Taiwan → Southeast Asia">台灣 → 東南亞市場連結</h3>
+            <p data-zh="具越南專案與印尼／越南市場拓展經驗，能以國際業務視角理解在地需求與合作節奏。" data-en="With Vietnam project and Indonesia/Vietnam market development experience, I bridge local needs with an international business perspective.">具越南專案與印尼／越南市場拓展經驗，能以國際業務視角理解在地需求與合作節奏。</p>
+            <div class="highlight-tags"><span>SEA</span><span>International Sales</span><span>Cross-cultural</span></div>
+          </article>
+        </div>
+
+        <div class="results-strip" aria-label="履歷摘要">
+          <div><strong>7</strong><span data-zh="段跨產業經歷" data-en="cross-industry roles">段跨產業經歷</span></div>
+          <div><strong>4</strong><span data-zh="種語言能力" data-en="languages">種語言能力</span></div>
+          <div><strong>2</strong><span data-zh="所大學學位" data-en="university degrees">所大學學位</span></div>
+          <div><strong>1</strong><span data-zh="個月到職準備期" data-en="month to availability">個月到職準備期</span></div>
         </div>
       </div>
     </section>
@@ -396,6 +436,45 @@
               <li class="tool-tag">Windows 7</li>
             </ul>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section id="portfolio" class="section portfolio-section section-alt reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-zh="代表成果" data-en="Selected Work">代表成果</p>
+          <h2 class="section-title" data-zh="從品牌定位到市場落地的三種場景" data-en="Three ways I turn positioning into momentum">從品牌定位到市場落地的三種場景</h2>
+          <p class="section-subtitle" data-zh="把歷年經驗整理成三個可快速理解的專案切面。" data-en="A quick view of three project patterns across my career.">把歷年經驗整理成三個可快速理解的專案切面。</p>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="card project-card">
+            <div class="project-topline"><span class="project-number">01</span><span class="project-type" data-zh="醫療保健" data-en="Healthcare">醫療保健</span></div>
+            <h3 data-zh="醫療器材產品上市" data-en="Medical Device Go-to-Market">醫療器材產品上市</h3>
+            <p data-zh="從 QSD 品質管理系統與查驗登記實務，到市場調研、競品分析、原廠溝通與經銷通路推廣，串起產品進入市場所需的關鍵節點。" data-en="Connected QSD quality management and registration practice with research, competitor analysis, OEM alignment, and channel development to move a product into market.">從 QSD 品質管理系統與查驗登記實務，到市場調研、競品分析、原廠溝通與經銷通路推廣，串起產品進入市場所需的關鍵節點。</p>
+            <div class="project-footer"><span>QSD</span><span>Market Research</span><span>Channels</span></div>
+          </article>
+
+          <article class="card project-card project-card-featured">
+            <div class="project-topline"><span class="project-number">02</span><span class="project-type" data-zh="創業與營運" data-en="Entrepreneurship">創業與營運</span></div>
+            <h3 data-zh="運動服務品牌從 0 到 1" data-en="Fitness Brand: From 0 to 1">運動服務品牌從 0 到 1</h3>
+            <p data-zh="以共同創辦人與營運長角色，完成商業計畫、資本與財務規劃、選址、空間規劃、會員經營與品牌定位，讓服務體驗與商業模型一起成長。" data-en="As co-founder and COO, shaped the business plan, finance, site and space planning, membership operations, and brand positioning so the service experience and business model grew together.">以共同創辦人與營運長角色，完成商業計畫、資本與財務規劃、選址、空間規劃、會員經營與品牌定位，讓服務體驗與商業模型一起成長。</p>
+            <div class="project-footer"><span>Business Plan</span><span>Brand</span><span>Operations</span></div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-topline"><span class="project-number">03</span><span class="project-type" data-zh="數位成長" data-en="Digital Growth">數位成長</span></div>
+            <h3 data-zh="SEO × 電商 × 大型活動" data-en="SEO × E-commerce × Events">SEO × 電商 × 大型活動</h3>
+            <p data-zh="整合網站 SEO、數位廣告、社群、電商平台與國際展會／馬拉松等活動，建立從內容觸及、互動到銷售提案的全通路推進。" data-en="Integrated SEO, paid media, social, e-commerce, and international exhibitions or marathon events into an omnichannel path from reach and engagement to sales proposals.">整合網站 SEO、數位廣告、社群、電商平台與國際展會／馬拉松等活動，建立從內容觸及、互動到銷售提案的全通路推進。</p>
+            <div class="project-footer"><span>SEO</span><span>E-commerce</span><span>Events</span></div>
+          </article>
+        </div>
+
+        <div class="work-style-card card">
+          <div><span class="section-eyebrow" data-zh="工作方式" data-en="How I Work">工作方式</span><h3 data-zh="清楚溝通、快速試做、持續優化" data-en="Clear alignment, fast pilots, continuous improvement">清楚溝通、快速試做、持續優化</h3></div>
+          <p data-zh="我習慣先釐清目標與受眾，再把策略拆成可執行的下一步；在跨部門合作中保持透明節奏，用回饋把成果做得更好。" data-en="I clarify goals and audiences first, then turn strategy into executable next steps. In cross-functional work, I keep communication transparent and use feedback to improve outcomes.">我習慣先釐清目標與受眾，再把策略拆成可執行的下一步；在跨部門合作中保持透明節奏，用回饋把成果做得更好。</p>
         </div>
       </div>
     </section>
